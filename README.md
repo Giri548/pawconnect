@@ -29,3 +29,19 @@ Demo logins (password demo123): adopter@pawconnect.com / shelter@pawconnect.com
 - Role-based dashboards for adopters and animal shelters
 - Persistent client-side state using localStorage
 - Responsive UI built with React, Vite, Tailwind CSS, and Lucide icons
+
+## Project Structure
+
+```text
+src/
+├── components/   # Reusable UI, pet, and dashboard components
+├── context/      # Global AppContext state provider
+├── data/         # Seed dataset for adoptable pets
+├── hooks/        # Custom hooks (useLocalStorage)
+├── layouts/      # Shared MainLayout wrapper
+├── pages/        # Route-level pages (Home, FindPet, Apply, Dashboards, Auth)
+├── utils/        # Validation helpers
+├── App.jsx       # Route configuration
+├── index.css     # Global Tailwind styles
+└── main.jsx      # Application entry point
+```
